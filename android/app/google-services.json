@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537201914875",
+    "project_id": "herbify-26f93",
+    "storage_bucket": "herbify-26f93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537201914875:android:b33a634e08fed2fd71115e",
+        "android_client_info": {
+          "package_name": "com.example.herbify_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzde9RGS_Xca7OZA2Lohh0Emh483ChsAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
